@@ -1,0 +1,49 @@
+Project Title
+
+Menu Driven Calculator using Python
+
+Problem Statement
+
+To design and implement a menu driven calculator that performs basic arithmetic operations such as addition, subtraction, multiplication, and division using Python.
+
+Objective
+
+To perform basic arithmetic operations
+
+To implement menu driven programming
+
+To understand input and output operations in Python
+
+To use conditional statements for decision making
+
+Tools Used
+
+Python 3
+
+VS Code / IDLE
+
+Project Description
+
+This project is a simple menu driven calculator developed using Python. The program displays a menu of arithmetic operations to the user. The user selects an operation by entering a choice number and then provides two numeric inputs. Based on the selected option, the program performs the corresponding arithmetic operation using conditional statements and displays the calculated result. This project helps in understanding the use of operators, input/output functions, and decision-making statements in Python.
+
+Algorithm
+
+Display the list of arithmetic operations
+
+Accept the user’s choice
+
+Read two numbers from the user
+
+Perform the selected operation
+
+Display the result
+
+Program (Python Code)
+
+(Write your Python code here)
+
+Conclusion
+
+This project demonstrates how Python can be used to build a simple menu driven calculator. It provides hands-on experience with operators, conditional statements, and user input/output, making it useful for beginners to understand basic programming concepts.
+
+If you want, I can also:
